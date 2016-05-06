@@ -9,4 +9,4 @@ This is a very rough but handy Infrared development kit. Theoretically kit test 
 ![](https://2.bp.blogspot.com/-4whA47tl2T0/Vs1Hh4eZ0II/AAAAAAAAM6k/YdXh_BiY5bQ/s320/photoresistor.jpg)
 The type I use is GM5539. When the photo-resistor is exposed to light, its resistance decreases. When light is blocked, the resistance of the photo-resistor increases.
 
-http://web.mit.edu/rec/www/workshop/voltage-divider.gif
+![](http://web.mit.edu/rec/www/workshop/voltage-divider.gif)
