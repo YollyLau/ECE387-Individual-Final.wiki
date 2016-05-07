@@ -24,9 +24,11 @@ Once the alarm is raised, the buzzer will sound as well as an LED will blink.
 
 All the staff will be built on Arduino Uno R3 board and operated by using Arduino code.
 
-## 2. Price List(in dollars)
-1. IR-remote kit: 7.99
+## 2. Price List(in dollars) and Purchase Links
+1. IR-remote kit: 7.99 
+[IR-remote kit](http://www.amazon.com/Arrela%C2%AE-Infrared-Controller-Hx1838-Receiver/dp/B00KKROUSG/ref=sr_1_2?ie=UTF8&qid=1461887109&sr=8-2&keywords=infrared+remote+kit+arduino)
 2. Photo-resistor: 6.99
+[Photo-resistor](http://www.amazon.com/SUNKEE-Sensitive-Resistor-Photoresistor-Optoresistor/dp/B00AQVYWA2/ref=sr_1_1?ie=UTF8&qid=1461885660&sr=8-1&keywords=photoresistor)
 3. Arduino Uno R3: 16.75
-4. Others including buzzer, LED, breadboard, 10k Ohm & 220 Ohm resistors and wires:
-I recommend 
+4. Sunfounder Project Super Starter Kit(including buzzer, LED, breadboard, 10k Ohm & 220 Ohm resistors and wires): 35.99
+[Starter Kit](http://www.amazon.com/Sunfounder-Project-Starter-Arduino-Mega2560/dp/B00D9M4BQU?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00)
