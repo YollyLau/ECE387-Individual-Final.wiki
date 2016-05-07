@@ -25,3 +25,8 @@ Once the alarm is raised, the buzzer will sound as well as an LED will blink.
 All the staff will be built on Arduino Uno R3 board and operated by using Arduino code.
 
 ## 2. Price List(in dollars)
+1. IR-remote kit: 7.99
+2. Photo-resistor: 6.99
+3. Arduino Uno R3: 16.75
+4. Others including buzzer, LED, breadboard, 10k Ohm & 220 Ohm resistors and wires:
+I recommend 
