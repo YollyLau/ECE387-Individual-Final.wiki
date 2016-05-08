@@ -1,6 +1,6 @@
 # 1. Code     
     #include <IRremote.h>
-// _Include above IRremote library[more information about the library](https://github.com/YollyLau/ECE387-Individual-Final/tree/master/IRremote_library) to send and receive infrared code_
+// _Include above IRremote library to send and receive infrared code_ [more information about the library](https://github.com/YollyLau/ECE387-Individual-Final/tree/master/IRremote_library)
 
     #include <IRremoteInt.h>
    
