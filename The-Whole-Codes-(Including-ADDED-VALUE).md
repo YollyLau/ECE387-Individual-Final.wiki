@@ -23,7 +23,7 @@
       {
        Serial.println(results.value, HEX);
 
-_The corresponding infrared code of turn on/off signal sent from the controller is 0xFFC23D加链接_
+_The corresponding infrared code of turn on/off signal sent from the controller is 0xFFC23D_ [other button codes of this controller](https://github.com/YollyLau/ECE387-Individual-Final/blob/master/corresponding_code_of_each_button_on_controller.ino)
 
        if (state == 0 && results.value == 0xFFC23D)
         {
