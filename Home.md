@@ -1,4 +1,5 @@
 # My Proposal and Some Basic Idea
+![](blob:https%3A//mail.google.com/6ba6b1ac-de65-4953-bf79-53cc0c75a3d6)
 
 For my final project, I do want to make a smart device that would be useful for people's daily life. My first decision was to make a smart reading and writing postures correcting reminder for those young children to prevent their eyes from being shortsighted. However, soon I found that this design might be too simple to work out since I only need to use a distance sensor as my main chip, which was not hard enough to be qualified as final. So I changed my mind and came up with another smart device. I call it Anti-Theft Smart bag.
 
